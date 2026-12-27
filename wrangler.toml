@@ -1,0 +1,8 @@
+name = "ayoorder-api"
+main = "worker.js"
+compatibility_date = "2026-12-27"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ayoorder-db"
+database_id = "4ca3d3f7-c876-4656-afd5-391b5a58deac"
